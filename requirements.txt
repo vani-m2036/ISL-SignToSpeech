@@ -1,0 +1,10 @@
+# ISL Sign-to-Speech — dependencies
+# Tested on macOS (Intel & Apple Silicon) with Python 3.10 and 3.11
+# Versions are loosened from the original repo to install cleanly on modern Macs.
+
+mediapipe>=0.10.9
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+tensorflow>=2.13.0,<2.17.0
+pyttsx3>=2.90
